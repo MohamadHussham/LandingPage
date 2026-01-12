@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fast Client Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <h2>BrandName</h2>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#contact" class="btn">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <h1>We Build Modern Websites<br />Fast & Reliable</h1>
+    <p>Landing pages, business sites & web apps delivered quickly.</p>
+    <button class="btn primary" id="heroBtn">Get Started</button>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-grid">
+      <div class="card">
+        <h3>Landing Pages</h3>
+        <p>High-conversion designs for startups and businesses.</p>
+        <button class="btn secondary">Learn More</button>
+      </div>
+
+      <div class="card">
+        <h3>Business Websites</h3>
+        <p>Professional websites with clean UI and fast delivery.</p>
+        <button class="btn secondary">Learn More</button>
+      </div>
+
+      <div class="card">
+        <h3>Web Applications</h3>
+        <p>Custom JS-based apps with API integrations.</p>
+        <button class="btn secondary">Learn More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn primary">Send Message</button>
+      <p id="formStatus"></p>
+    </form>
+  </section>
+
+  <footer>
+    © 2026 BrandName. All rights reserved.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
